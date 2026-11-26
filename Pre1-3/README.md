@@ -132,7 +132,7 @@ codyssey_AIO_ruav/
     ├── data.json               # 정상 필터·패턴 데이터 (5×5, 13×13, 25×25)
     ├── data_error_test.json    # 크기 불일치 재현용 데이터 (size_5_1 패턴만 4행)
     └── docs/
-        └── screenshots/        # 실행 증거 캡처 01~09 (11은 생략, 10은 재현 실행 후 추가)
+        └── screenshots/        # 실행 증거 캡처 01~10 (11은 생략)
 ```
 
 | 파일 | 역할 |
@@ -336,6 +336,8 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 ![모드 2 결과 요약](docs/screenshots/08_mode2_summary.png)
 ![모드 2 크기 불일치 1](docs/screenshots/09_error_tests1.png)
 ![모드 2 크기 불일치 2](docs/screenshots/09_error_tests2.png)
+![재현 확인 1](docs/screenshots/10_final_run1.png)
+![재현 확인 2](docs/screenshots/10_final_run2.png)
 
 </details>
 
@@ -364,7 +366,12 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 
 모드 1의 행 수는 한 줄씩 3번 입력받는 구조로 보장합니다 ([3-2](#3-2-입력예외-처리) 참고). 모드 1 케이스의 증거는 [7-2](#7-2-기능-실행-증거)의 `02`~`04` 캡처입니다.
 
-[TODO: 단계10 — 새 폴더에서 처음부터 실행한 재현 확인 캡처 `10_final_run.png`]
+**재현 확인 (새 폴더에서 처음부터 실행)**
+
+| 재현 단계 | 캡처 | 확인 내용 | 검증 상태 |
+| --- | --- | --- | --- |
+| clone 후 실행 | [10_final_run1.png](docs/screenshots/10_final_run1.png) | 새 폴더 `test_M3`에서 `git clone` → `git log`로 최신 `main`(`e754fa2`) 확인 → `python3 main.py` | 실행 확인 |
+| 모드 2 결과 | [10_final_run2.png](docs/screenshots/10_final_run2.png) | 전체 6개 / PASS 3 / FAIL 3, 실패 사유 모두 "동점", 성능 표 출력 ([7-3](#7-3-테스트-케이스) 표와 같음) | 실행 확인 |
 
 ### 7-4. Git 기록
 
@@ -372,9 +379,9 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 | --- | --- |
 | 작업 저장소 | `codyssey_AIO_ruav` ([1-2](#1-2-저장소-정보)) |
 | 작업 브랜치 | `mission/pre1-3` (`main`에서 분기) |
-| 사용한 명령어 | `git status` (변경 파일 확인), `git add Pre1-3`, `git commit`, `git push -u origin mission/pre1-3` |
-| 커밋 | `52bce56` Feat: Pre1-3 Mini NPU 시뮬레이터 구현 및 README 작성 (16개 파일)<br>이후 이 Git 기록을 채운 `Docs:` 커밋 |
-| 원격 브랜치 | `origin/mission/pre1-3` (push로 생성) |
+| 사용한 명령어 | `git status`, `git add`, `git commit`, `git push`, `git checkout main`, `git merge --ff-only mission/pre1-3`, `git clone` (재현 확인), `git log --oneline` |
+| 주요 커밋 | `52bce56` Feat: Pre1-3 Mini NPU 시뮬레이터 구현 및 README 작성 (16개 파일)<br>`107f633` Docs: 루트 README 미션 목록에 Pre1-3 추가<br>`e754fa2` Docs: Pre1-3 구조도 가독성 개선<br>이후 재현 확인 기록 `Docs:` 커밋 |
+| 병합 | `mission/pre1-3` → `main` fast-forward 병합(병합 커밋 없음), Pre1-1과 같은 방식 |
 | 커밋 메시지 규칙 | `Feat:` / `Fix:` / `Docs:` / `Refactor:` / `Merge:` + 변경 요약 한 줄 |
 
 ### 7-5. 결과 리포트
