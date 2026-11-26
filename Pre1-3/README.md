@@ -322,20 +322,20 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 
 `05`~`09`는 라벨 처리를 고치기 전 코드로 촬영했습니다. `05`~`08`은 수정 후 코드로 모드 2를 다시 실행해 같은 결과임을 확인했습니다. `09`의 크기 검사 코드는 수정하지 않았습니다.
 
-<details>
+<details open>
 <summary>캡처 보기</summary>
 
-![Python·Git 버전](docs/screenshots/01_env.png)
-![모드 1 입력 오류](docs/screenshots/02_mode1_input_error.png)
-![모드 1 정상 입력](docs/screenshots/03_mode1_normal.png)
-![모드 1 동점](docs/screenshots/04_mode1_tie.png)
-![모드 2 데이터 로드](docs/screenshots/05_mode2_load.png)
-![모드 2 케이스별 판정 1](docs/screenshots/06_mode2_case1.png)
-![모드 2 케이스별 판정 2](docs/screenshots/06_mode2_case2.png)
-![모드 2 성능 분석](docs/screenshots/07_perf_table.png)
-![모드 2 결과 요약](docs/screenshots/08_mode2_summary.png)
-![모드 2 크기 불일치 1](docs/screenshots/09_error_tests1.png)
-![모드 2 크기 불일치 2](docs/screenshots/09_error_tests2.png)
+<img src="docs/screenshots/01_env.png" alt="Python·Git 버전" width="70%">
+<img src="docs/screenshots/02_mode1_input_error.png" alt="모드 1 입력 오류" width="70%">
+<img src="docs/screenshots/03_mode1_normal.png" alt="모드 1 정상 입력" width="70%">
+<img src="docs/screenshots/04_mode1_tie.png" alt="모드 1 동점" width="70%">
+<img src="docs/screenshots/05_mode2_load.png" alt="모드 2 데이터 로드" width="70%">
+<img src="docs/screenshots/06_mode2_case1.png" alt="모드 2 케이스별 판정 1" width="70%">
+<img src="docs/screenshots/06_mode2_case2.png" alt="모드 2 케이스별 판정 2" width="70%">
+<img src="docs/screenshots/07_perf_table.png" alt="모드 2 성능 분석" width="70%">
+<img src="docs/screenshots/08_mode2_summary.png" alt="모드 2 결과 요약" width="70%">
+<img src="docs/screenshots/09_error_tests1.png" alt="모드 2 크기 불일치 1" width="70%">
+<img src="docs/screenshots/09_error_tests2.png" alt="모드 2 크기 불일치 2" width="70%">
 </details>
 
 ### 7-3. 테스트 케이스
@@ -367,8 +367,8 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 
 새 폴더 `~/test_M3`에 `main` 브랜치를 clone한 뒤 `Pre1-3`에서 모드 2를 실행했습니다. clone한 시점의 커밋은 `e754fa2`이고, PASS 3 / FAIL 3과 실패 사유 3건이 7-2의 05~08과 같게 나왔습니다. 성능 시간 값은 실행할 때마다 달라서 07의 값과는 같지 않습니다.
 
-![새 폴더 clone과 실행 시작](docs/screenshots/10_final_run1.png)
-![재현 실행 결과 요약과 성능 표](docs/screenshots/10_final_run2.png)
+<img src="docs/screenshots/10_final_run1.png" alt="새 폴더 clone과 실행 시작" width="70%">
+<img src="docs/screenshots/10_final_run2.png" alt="재현 실행 결과 요약과 성능 표" width="70%">
 
 ### 7-4. Git 기록
 
