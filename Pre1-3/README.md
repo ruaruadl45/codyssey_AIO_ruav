@@ -367,10 +367,10 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 | --- | --- |
 | 작업 저장소 | `codyssey_AIO_ruav` ([1-2](#1-2-저장소-정보)) |
 | 작업 브랜치 | `mission/pre1-3` (`main`에서 분기) |
-| Pre1-3 커밋 | [TODO: 커밋 후 기재 — README 작성 시점에는 `Pre1-3/` 폴더가 아직 커밋되지 않음] |
+| 사용한 명령어 | `git status` (변경 파일 확인), `git add Pre1-3`, `git commit`, `git push -u origin mission/pre1-3` |
+| 커밋 | `52bce56` Feat: Pre1-3 Mini NPU 시뮬레이터 구현 및 README 작성 (16개 파일)<br>이후 이 Git 기록을 채운 `Docs:` 커밋 |
+| 원격 브랜치 | `origin/mission/pre1-3` (push로 생성) |
 | 커밋 메시지 규칙 | `Feat:` / `Fix:` / `Docs:` / `Refactor:` / `Merge:` + 변경 요약 한 줄 |
-
-실제로 사용한 Git 명령어만 기록하기 위해, 커밋·push를 마친 뒤 이 표를 채웁니다.
 
 ### 7-5. 결과 리포트
 
