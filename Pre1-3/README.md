@@ -336,9 +336,6 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 ![모드 2 결과 요약](docs/screenshots/08_mode2_summary.png)
 ![모드 2 크기 불일치 1](docs/screenshots/09_error_tests1.png)
 ![모드 2 크기 불일치 2](docs/screenshots/09_error_tests2.png)
-![재현 확인 1](docs/screenshots/10_final_run1.png)
-![재현 확인 2](docs/screenshots/10_final_run2.png)
-
 </details>
 
 ### 7-3. 테스트 케이스
@@ -366,12 +363,12 @@ Python·Git 버전 등 환경 정보는 [1-1](#1-1-개발-환경)에 정리했�
 
 모드 1의 행 수는 한 줄씩 3번 입력받는 구조로 보장합니다 ([3-2](#3-2-입력예외-처리) 참고). 모드 1 케이스의 증거는 [7-2](#7-2-기능-실행-증거)의 `02`~`04` 캡처입니다.
 
-**재현 확인 (새 폴더에서 처음부터 실행)**
+**재현 실행 (새 폴더에서 `git clone` 후 실행)**
 
-| 재현 단계 | 캡처 | 확인 내용 | 검증 상태 |
-| --- | --- | --- | --- |
-| clone 후 실행 | [10_final_run1.png](docs/screenshots/10_final_run1.png) | 새 폴더 `test_M3`에서 `git clone` → `git log`로 최신 `main`(`e754fa2`) 확인 → `python3 main.py` | 실행 확인 |
-| 모드 2 결과 | [10_final_run2.png](docs/screenshots/10_final_run2.png) | 전체 6개 / PASS 3 / FAIL 3, 실패 사유 모두 "동점", 성능 표 출력 ([7-3](#7-3-테스트-케이스) 표와 같음) | 실행 확인 |
+새 폴더 `~/test_M3`에 `main` 브랜치를 clone한 뒤 `Pre1-3`에서 모드 2를 실행했습니다. clone한 시점의 커밋은 `e754fa2`이고, PASS 3 / FAIL 3과 실패 사유 3건이 7-2의 05~08과 같게 나왔습니다. 성능 시간 값은 실행할 때마다 달라서 07의 값과는 같지 않습니다.
+
+![새 폴더 clone과 실행 시작](docs/screenshots/10_final_run1.png)
+![재현 실행 결과 요약과 성능 표](docs/screenshots/10_final_run2.png)
 
 ### 7-4. Git 기록
 
